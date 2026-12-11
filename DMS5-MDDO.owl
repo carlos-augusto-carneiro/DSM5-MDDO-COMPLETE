@@ -1,0 +1,1975 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://example.com#"
+     xml:base="http://example.com"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:gufo="http://purl.org/nemo/gufo#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:vann="http://purl.org/vocab/vann/"
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:example="http://example.com#">
+    <owl:Ontology rdf:about="http://example.com">
+        <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+        <terms:created>Carlos Augusto Carneiro de Freitas Filho</terms:created>
+        <rdfs:comment>O propósito da ontologia DSM5-MDDO é fornecer um modelo de conhecimento consensual sobre o Transtorno Depressivo Maior (TDM) segundo o DSM-5, de modo a permitir a inferência semântica e a estruturação automática de marcadores sintomáticos e fatores de risco extraídos de textos não estruturados de mídias sociais, para uso em pesquisas acadêmicas e em plataformas de saúde pública.</rdfs:comment>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/1999/02/22-rdf-syntax-ns#label -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#label"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.com#Acompanha -->
+
+    <owl:ObjectProperty rdf:about="http://example.com#Acompanha">
+        <rdfs:domain rdf:resource="http://example.com#ProfissionalDeSade"/>
+        <rdfs:range rdf:resource="http://example.com#Paciente"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.com#Especificador_1 -->
+
+    <owl:ObjectProperty rdf:about="http://example.com#Especificador_1">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasReifiedQualityValue"/>
+        <rdfs:domain rdf:resource="http://example.com#EpisdioDepressivoMaior"/>
+        <rdfs:range rdf:resource="http://example.com#Especificador"/>
+        <rdfs:label xml:lang="en">Especificador</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.com#Gravidade_1 -->
+
+    <owl:ObjectProperty rdf:about="http://example.com#Gravidade_1">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasReifiedQualityValue"/>
+        <rdfs:domain rdf:resource="http://example.com#EpisdioDepressivoMaior"/>
+        <rdfs:range rdf:resource="http://example.com#Gravidade"/>
+        <rdfs:label xml:lang="en">Gravidade</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.com#ParenteDe -->
+
+    <owl:ObjectProperty rdf:about="http://example.com#ParenteDe">
+        <rdfs:domain rdf:resource="http://example.com#Parente"/>
+        <rdfs:range rdf:resource="http://example.com#Paciente"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.com#aumentaRiscoPara -->
+
+    <owl:ObjectProperty rdf:about="http://example.com#aumentaRiscoPara">
+        <rdfs:domain rdf:resource="http://example.com#ExperinciaAdversaNaInfncia"/>
+        <rdfs:range rdf:resource="http://example.com#EpisdioDepressivoMaior"/>
+        <rdfs:label xml:lang="en">aumentaRiscoPara</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.com#coocorreCom -->
+
+    <owl:ObjectProperty rdf:about="http://example.com#coocorreCom">
+        <rdfs:domain rdf:resource="http://example.com#TranstornoDepressivoMaior"/>
+        <rdfs:range rdf:resource="http://example.com#Comorbidade"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.com#podeDesencadear -->
+
+    <owl:ObjectProperty rdf:about="http://example.com#podeDesencadear">
+        <rdfs:domain rdf:resource="http://example.com#EpisdioDepressivoMaior"/>
+        <rdfs:range rdf:resource="http://example.com#EventoEstressanteDeVida"/>
+        <rdfs:label xml:lang="en">podeDesencadear</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.com#predispoeA -->
+
+    <owl:ObjectProperty rdf:about="http://example.com#predispoeA">
+        <rdfs:domain rdf:resource="http://example.com#EventoEstressanteDeVida"/>
+        <rdfs:range rdf:resource="http://example.com#ExperinciaAdversaNaInfncia"/>
+        <rdfs:label xml:lang="en">predispoeA</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.com#Psicotico -->
+
+    <owl:DatatypeProperty rdf:about="http://example.com#Psicotico">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+        <rdfs:domain rdf:resource="http://example.com#EpisdioDepressivoMaior"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label xml:lang="en">Psicotico</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com#dataFim -->
+
+    <owl:DatatypeProperty rdf:about="http://example.com#dataFim">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+        <rdfs:domain rdf:resource="http://example.com#EventoClinico"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">dataFim</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com#dataInicio -->
+
+    <owl:DatatypeProperty rdf:about="http://example.com#dataInicio">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+        <rdfs:domain rdf:resource="http://example.com#EventoClinico"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">dataInicio</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.com#AcompanhamentoClnico -->
+
+    <owl:Class rdf:about="http://example.com#AcompanhamentoClnico">
+        <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+                <owl:someValuesFrom rdf:resource="http://example.com#ProfissionalDeSade"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.com#Paciente"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#Adulto -->
+
+    <owl:Class rdf:about="http://example.com#Adulto">
+        <rdfs:subClassOf rdf:resource="http://example.com#Pessoa"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#AgitaoOuRetardoPsicomotor -->
+
+    <owl:Class rdf:about="http://example.com#AgitaoOuRetardoPsicomotor">
+        <rdfs:subClassOf rdf:resource="http://example.com#SintomaSecundrio"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#AlteraoDePesoOuApetite -->
+
+    <owl:Class rdf:about="http://example.com#AlteraoDePesoOuApetite">
+        <rdfs:subClassOf rdf:resource="http://example.com#SintomaSecundrio"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#Comorbidade -->
+
+    <owl:Class rdf:about="http://example.com#Comorbidade">
+        <rdfs:subClassOf rdf:resource="http://example.com#CondioDeSade"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.com#CoocorrnciaClnica"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#CondicaoClinicaCronicaAssociada -->
+
+    <owl:Class rdf:about="http://example.com#CondicaoClinicaCronicaAssociada">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#Diabetes"/>
+                    <rdf:Description rdf:about="http://example.com#DoenaCardiovascular"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.com#CondioClnica"/>
+        <rdfs:comment>Classe definida que agrupa condições clínicas crônicas frequentemente associadas à depressão (Diabetes ou Doença Cardiovascular).</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#CondioClnica -->
+
+    <owl:Class rdf:about="http://example.com#CondioClnica">
+        <rdfs:subClassOf rdf:resource="http://example.com#CondioDeSade"/>
+        <owl:disjointWith rdf:resource="http://example.com#TranstornoMental"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#CondioDeSade -->
+
+    <owl:Class rdf:about="http://example.com#CondioDeSade">
+        <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#CoocorrnciaClnica -->
+
+    <owl:Class rdf:about="http://example.com#CoocorrnciaClnica">
+        <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.com#Comorbidade"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.com#TranstornoDepressivoMaior"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#CrianaEAdolescente -->
+
+    <owl:Class rdf:about="http://example.com#CrianaEAdolescente">
+        <rdfs:subClassOf rdf:resource="http://example.com#Pessoa"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#Diabetes -->
+
+    <owl:Class rdf:about="http://example.com#Diabetes">
+        <rdfs:subClassOf rdf:resource="http://example.com#CondioClnica"/>
+        <owl:disjointWith rdf:resource="http://example.com#DoenaCardiovascular"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#DificuldadeDeConcentrao -->
+
+    <owl:Class rdf:about="http://example.com#DificuldadeDeConcentrao">
+        <rdfs:subClassOf rdf:resource="http://example.com#SintomaSecundrio"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#DoenaCardiovascular -->
+
+    <owl:Class rdf:about="http://example.com#DoenaCardiovascular">
+        <rdfs:subClassOf rdf:resource="http://example.com#CondioClnica"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#EpisdioDepressivoMaior -->
+
+    <owl:Class rdf:about="http://example.com#EpisdioDepressivoMaior">
+        <rdfs:subClassOf rdf:resource="http://example.com#EventoClinico"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#manifestedIn"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.com#SintomaPrimrio"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#manifestedIn"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.com#TranstornoDepressivoMaior"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#participatedIn"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.com#IndivduoComHistricoDepressivo"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#manifestedIn"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.com#SintomaPrimrio"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#manifestedIn"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">7</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.com#SintomaSecundrio"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#EpisodioDepressivoGrave -->
+
+    <owl:Class rdf:about="http://example.com#EpisodioDepressivoGrave">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#EpisdioDepressivoMaior"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.com#Gravidade_1"/>
+                        <owl:hasValue rdf:resource="http://example.com#Grave"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.com#EpisdioDepressivoMaior"/>
+        <rdfs:comment>Classe definida que classifica automaticamente todo Episódio Depressivo Maior cuja gravidade seja &apos;Grave&apos;.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#EpisodioDepressivoPsicotico -->
+
+    <owl:Class rdf:about="http://example.com#EpisodioDepressivoPsicotico">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#EpisdioDepressivoMaior"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.com#Psicotico"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.com#EpisdioDepressivoMaior"/>
+        <rdfs:comment>Classe definida que classifica automaticamente todo Episódio Depressivo Maior com presença de características psicóticas (Psicotico = true).</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#Especificador -->
+
+    <owl:Class rdf:about="http://example.com#Especificador">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#CaractersticasAtpicas"/>
+                    <rdf:Description rdf:about="http://example.com#CaractersticasMelanclicas"/>
+                    <rdf:Description rdf:about="http://example.com#CaractersticasMistas"/>
+                    <rdf:Description rdf:about="http://example.com#Catatonia"/>
+                    <rdf:Description rdf:about="http://example.com#IncioNoPeriparto"/>
+                    <rdf:Description rdf:about="http://example.com#PadroSazonal"/>
+                    <rdf:Description rdf:about="http://example.com#SofrimentoAnsioso"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#QualityValue"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#EventoClinico -->
+
+    <owl:Class rdf:about="http://example.com#EventoClinico">
+        <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#EventoEstressanteDeVida -->
+
+    <owl:Class rdf:about="http://example.com#EventoEstressanteDeVida">
+        <rdfs:subClassOf rdf:resource="http://example.com#EventoClinico"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#EventoGatilhoOuRisco -->
+
+    <owl:Class rdf:about="http://example.com#EventoGatilhoOuRisco">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#EventoEstressanteDeVida"/>
+                    <rdf:Description rdf:about="http://example.com#ExperinciaAdversaNaInfncia"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.com#EventoClinico"/>
+        <rdfs:comment>Classe definida que reúne eventos que atuam como gatilho ou vulnerabilidade para o TDM (Evento Estressante de Vida ou Experiência Adversa na Infância).</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#ExperinciaAdversaNaInfncia -->
+
+    <owl:Class rdf:about="http://example.com#ExperinciaAdversaNaInfncia">
+        <rdfs:subClassOf rdf:resource="http://example.com#EventoClinico"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#participatedIn"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:someValuesFrom rdf:resource="http://example.com#CrianaEAdolescente"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#FadigaOuPerdaDeEnergia -->
+
+    <owl:Class rdf:about="http://example.com#FadigaOuPerdaDeEnergia">
+        <rdfs:subClassOf rdf:resource="http://example.com#SintomaSecundrio"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#Gravidade -->
+
+    <owl:Class rdf:about="http://example.com#Gravidade">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#Grave"/>
+                    <rdf:Description rdf:about="http://example.com#Leve"/>
+                    <rdf:Description rdf:about="http://example.com#Moderado"/>
+                    <rdf:Description rdf:about="http://example.com#NoEspecificado"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#QualityValue"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#HumorDeprimido -->
+
+    <owl:Class rdf:about="http://example.com#HumorDeprimido">
+        <rdfs:subClassOf rdf:resource="http://example.com#SintomaPrimrio"/>
+        <owl:disjointWith rdf:resource="http://example.com#PerdaDeInteresseOuPrazer"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#IdeaoSuicida -->
+
+    <owl:Class rdf:about="http://example.com#IdeaoSuicida">
+        <rdfs:subClassOf rdf:resource="http://example.com#SintomaSecundrio"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#IndivduoComHistricoDepressivo -->
+
+    <owl:Class rdf:about="http://example.com#IndivduoComHistricoDepressivo">
+        <rdfs:subClassOf rdf:resource="http://example.com#Pessoa"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#participatedIn"/>
+                <owl:someValuesFrom rdf:resource="http://example.com#EpisdioDepressivoMaior"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#InutilidadeOuCulpaExcessiva -->
+
+    <owl:Class rdf:about="http://example.com#InutilidadeOuCulpaExcessiva">
+        <rdfs:subClassOf rdf:resource="http://example.com#SintomaSecundrio"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#Neuroticismo -->
+
+    <owl:Class rdf:about="http://example.com#Neuroticismo">
+        <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.com#Pessoa"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#Paciente -->
+
+    <owl:Class rdf:about="http://example.com#Paciente">
+        <rdfs:subClassOf rdf:resource="http://example.com#Pessoa"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:someValuesFrom rdf:resource="http://example.com#AcompanhamentoClnico"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#PacienteComComorbidade -->
+
+    <owl:Class rdf:about="http://example.com#PacienteComComorbidade">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#Paciente"/>
+                    <owl:Restriction>
+                        <owl:onProperty>
+                            <rdf:Description>
+                                <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+                            </rdf:Description>
+                        </owl:onProperty>
+                        <owl:someValuesFrom rdf:resource="http://example.com#Comorbidade"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.com#Paciente"/>
+        <rdfs:comment>Classe definida que identifica pacientes que possuem ao menos uma Comorbidade associada.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#PacienteComHistoricoFamiliar -->
+
+    <owl:Class rdf:about="http://example.com#PacienteComHistoricoFamiliar">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#Paciente"/>
+                    <owl:Restriction>
+                        <owl:onProperty>
+                            <rdf:Description>
+                                <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+                            </rdf:Description>
+                        </owl:onProperty>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://example.com#VnculoFamiliar"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+                                        <owl:someValuesFrom>
+                                            <owl:Class>
+                                                <owl:intersectionOf rdf:parseType="Collection">
+                                                    <rdf:Description rdf:about="http://example.com#Parente"/>
+                                                    <owl:Restriction>
+                                                        <owl:onProperty>
+                                                            <rdf:Description>
+                                                                <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+                                                            </rdf:Description>
+                                                        </owl:onProperty>
+                                                        <owl:someValuesFrom rdf:resource="http://example.com#TranstornoDepressivoMaior"/>
+                                                    </owl:Restriction>
+                                                </owl:intersectionOf>
+                                            </owl:Class>
+                                        </owl:someValuesFrom>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.com#Paciente"/>
+        <rdfs:comment>Classe definida que identifica pacientes que possuem vínculo familiar com um parente diagnosticado com Transtorno Depressivo Maior.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#PacienteComRiscoSuicida -->
+
+    <owl:Class rdf:about="http://example.com#PacienteComRiscoSuicida">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#Paciente"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#participatedIn"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://example.com#EpisdioDepressivoMaior"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty>
+                                            <rdf:Description>
+                                                <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#manifestedIn"/>
+                                            </rdf:Description>
+                                        </owl:onProperty>
+                                        <owl:someValuesFrom rdf:resource="http://example.com#IdeaoSuicida"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.com#Paciente"/>
+        <rdfs:comment>Classe definida que identifica pacientes que participaram de ao menos um Episódio Depressivo Maior com manifestação de Ideação Suicida.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#PacienteExpostoATraumaInfantil -->
+
+    <owl:Class rdf:about="http://example.com#PacienteExpostoATraumaInfantil">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#Paciente"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#participatedIn"/>
+                        <owl:someValuesFrom rdf:resource="http://example.com#ExperinciaAdversaNaInfncia"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.com#Paciente"/>
+        <rdfs:comment>Classe definida que identifica pacientes que vivenciaram ao menos uma Experiência Adversa na Infância.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#PacienteSobAcompanhamentoClinico -->
+
+    <owl:Class rdf:about="http://example.com#PacienteSobAcompanhamentoClinico">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#Paciente"/>
+                    <owl:Restriction>
+                        <owl:onProperty>
+                            <rdf:Description>
+                                <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+                            </rdf:Description>
+                        </owl:onProperty>
+                        <owl:someValuesFrom rdf:resource="http://example.com#AcompanhamentoClnico"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.com#Paciente"/>
+        <rdfs:comment>Classe definida que identifica pacientes mediados por ao menos um Acompanhamento Clínico.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#Parente -->
+
+    <owl:Class rdf:about="http://example.com#Parente">
+        <rdfs:subClassOf rdf:resource="http://example.com#Pessoa"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:someValuesFrom rdf:resource="http://example.com#VnculoFamiliar"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#PerdaDeInteresseOuPrazer -->
+
+    <owl:Class rdf:about="http://example.com#PerdaDeInteresseOuPrazer">
+        <rdfs:subClassOf rdf:resource="http://example.com#SintomaPrimrio"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#PerturbaoDoSono -->
+
+    <owl:Class rdf:about="http://example.com#PerturbaoDoSono">
+        <rdfs:subClassOf rdf:resource="http://example.com#SintomaSecundrio"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#Pessoa -->
+
+    <owl:Class rdf:about="http://example.com#Pessoa">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#Adulto"/>
+                    <rdf:Description rdf:about="http://example.com#CrianaEAdolescente"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:someValuesFrom rdf:resource="http://example.com#CondioDeSade"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#PessoaEmLuto -->
+
+    <owl:Class rdf:about="http://example.com#PessoaEmLuto">
+        <rdfs:subClassOf rdf:resource="http://example.com#Pessoa"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#ProfissionalDeSade -->
+
+    <owl:Class rdf:about="http://example.com#ProfissionalDeSade">
+        <rdfs:subClassOf rdf:resource="http://example.com#Pessoa"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:someValuesFrom rdf:resource="http://example.com#AcompanhamentoClnico"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#Sintoma -->
+
+    <owl:Class rdf:about="http://example.com#Sintoma">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#SintomaPrimrio"/>
+                    <rdf:Description rdf:about="http://example.com#SintomaSecundrio"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.com#Pessoa"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#SintomaDiagnosticoObrigatorio -->
+
+    <owl:Class rdf:about="http://example.com#SintomaDiagnosticoObrigatorio">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#HumorDeprimido"/>
+                    <rdf:Description rdf:about="http://example.com#PerdaDeInteresseOuPrazer"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.com#SintomaPrimrio"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#SintomaPrimrio -->
+
+    <owl:Class rdf:about="http://example.com#SintomaPrimrio">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#HumorDeprimido"/>
+                    <rdf:Description rdf:about="http://example.com#PerdaDeInteresseOuPrazer"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.com#Sintoma"/>
+        <owl:disjointWith rdf:resource="http://example.com#SintomaSecundrio"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#SintomaSecundrio -->
+
+    <owl:Class rdf:about="http://example.com#SintomaSecundrio">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#AgitaoOuRetardoPsicomotor"/>
+                    <rdf:Description rdf:about="http://example.com#AlteraoDePesoOuApetite"/>
+                    <rdf:Description rdf:about="http://example.com#DificuldadeDeConcentrao"/>
+                    <rdf:Description rdf:about="http://example.com#FadigaOuPerdaDeEnergia"/>
+                    <rdf:Description rdf:about="http://example.com#IdeaoSuicida"/>
+                    <rdf:Description rdf:about="http://example.com#InutilidadeOuCulpaExcessiva"/>
+                    <rdf:Description rdf:about="http://example.com#PerturbaoDoSono"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.com#Sintoma"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#TranstornoDaPersonalidadeBorderline -->
+
+    <owl:Class rdf:about="http://example.com#TranstornoDaPersonalidadeBorderline">
+        <rdfs:subClassOf rdf:resource="http://example.com#TranstornoMental"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#TranstornoDeAnsiedade -->
+
+    <owl:Class rdf:about="http://example.com#TranstornoDeAnsiedade">
+        <rdfs:subClassOf rdf:resource="http://example.com#TranstornoMental"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#TranstornoDepressivoMaior -->
+
+    <owl:Class rdf:about="http://example.com#TranstornoDepressivoMaior">
+        <rdfs:subClassOf rdf:resource="http://example.com#TranstornoMental"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#TranstornoDepressivoMaiorDeEpisdionico"/>
+                    <rdf:Description rdf:about="http://example.com#TranstornoDepressivoMaiorRecorrente"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#TranstornoDepressivoMaiorEmEpisdio"/>
+                    <rdf:Description rdf:about="http://example.com#TranstornoDepressivoMaiorEmRemissoCompleta"/>
+                    <rdf:Description rdf:about="http://example.com#TranstornoDepressivoMaiorEmRemissoParcial"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#manifestedIn"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.com#EpisdioDepressivoMaior"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#TranstornoDepressivoMaiorDeEpisdionico -->
+
+    <owl:Class rdf:about="http://example.com#TranstornoDepressivoMaiorDeEpisdionico">
+        <rdfs:subClassOf rdf:resource="http://example.com#TranstornoDepressivoMaior"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#TranstornoDepressivoMaiorEmEpisdio -->
+
+    <owl:Class rdf:about="http://example.com#TranstornoDepressivoMaiorEmEpisdio">
+        <rdfs:subClassOf rdf:resource="http://example.com#TranstornoDepressivoMaior"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#TranstornoDepressivoMaiorEmRemissoCompleta -->
+
+    <owl:Class rdf:about="http://example.com#TranstornoDepressivoMaiorEmRemissoCompleta">
+        <rdfs:subClassOf rdf:resource="http://example.com#TranstornoDepressivoMaior"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#TranstornoDepressivoMaiorEmRemissoParcial -->
+
+    <owl:Class rdf:about="http://example.com#TranstornoDepressivoMaiorEmRemissoParcial">
+        <rdfs:subClassOf rdf:resource="http://example.com#TranstornoDepressivoMaior"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#TranstornoDepressivoMaiorRecorrente -->
+
+    <owl:Class rdf:about="http://example.com#TranstornoDepressivoMaiorRecorrente">
+        <rdfs:subClassOf rdf:resource="http://example.com#TranstornoDepressivoMaior"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#TranstornoDepressivoSemEpisodioAtivo -->
+
+    <owl:Class rdf:about="http://example.com#TranstornoDepressivoSemEpisodioAtivo">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#TranstornoDepressivoMaiorEmRemissoCompleta"/>
+                    <rdf:Description rdf:about="http://example.com#TranstornoDepressivoMaiorEmRemissoParcial"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.com#TranstornoDepressivoMaior"/>
+        <rdfs:comment>Classe definida que agrupa casos de TDM em estado de remissão parcial ou completa.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#TranstornoMental -->
+
+    <owl:Class rdf:about="http://example.com#TranstornoMental">
+        <rdfs:subClassOf rdf:resource="http://example.com#CondioDeSade"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#TranstornoMentalComorbidoComum -->
+
+    <owl:Class rdf:about="http://example.com#TranstornoMentalComorbidoComum">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.com#TranstornoDaPersonalidadeBorderline"/>
+                    <rdf:Description rdf:about="http://example.com#TranstornoDeAnsiedade"/>
+                    <rdf:Description rdf:about="http://example.com#TranstornoPorUsoDeSubstncias"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.com#TranstornoMental"/>
+        <rdfs:comment>Classe definida que agrupa transtornos mentais de alta coocorrência com o TDM (Ansiedade, Personalidade Borderline ou Uso de Substâncias).</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#TranstornoPorUsoDeSubstncias -->
+
+    <owl:Class rdf:about="http://example.com#TranstornoPorUsoDeSubstncias">
+        <rdfs:subClassOf rdf:resource="http://example.com#TranstornoMental"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.com#VnculoFamiliar -->
+
+    <owl:Class rdf:about="http://example.com#VnculoFamiliar">
+        <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.com#Paciente"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.com#Parente"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.com#Acompanha -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Acompanha">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#AcompanhamentoClnico -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#AcompanhamentoClnico">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Acompanhamento_01 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Acompanhamento_01">
+        <rdf:type rdf:resource="http://example.com#AcompanhamentoClnico"/>
+        <gufo:mediates rdf:resource="http://example.com#Paciente_01"/>
+        <gufo:mediates rdf:resource="http://example.com#Profissional_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Acompanhamento_02 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Acompanhamento_02">
+        <rdf:type rdf:resource="http://example.com#AcompanhamentoClnico"/>
+        <gufo:mediates rdf:resource="http://example.com#Paciente_02"/>
+        <gufo:mediates rdf:resource="http://example.com#Profissional_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Adulto -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Adulto">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Phase"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#AgitaoOuRetardoPsicomotor -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#AgitaoOuRetardoPsicomotor">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#AlteraoDePesoOuApetite -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#AlteraoDePesoOuApetite">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#CaractersticasAtpicas -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#CaractersticasAtpicas">
+        <rdf:type rdf:resource="http://example.com#Especificador"/>
+        <rdf:label>[object Object]</rdf:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#CaractersticasMelanclicas -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#CaractersticasMelanclicas">
+        <rdf:type rdf:resource="http://example.com#Especificador"/>
+        <rdf:label>[object Object]</rdf:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#CaractersticasMistas -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#CaractersticasMistas">
+        <rdf:type rdf:resource="http://example.com#Especificador"/>
+        <rdf:label>[object Object]</rdf:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Catatonia -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Catatonia">
+        <rdf:type rdf:resource="http://example.com#Especificador"/>
+        <rdf:label>[object Object]</rdf:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Comorbidade -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Comorbidade">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Comorbidade_01 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Comorbidade_01">
+        <rdf:type rdf:resource="http://example.com#Diabetes"/>
+        <gufo:inheresIn rdf:resource="http://example.com#Paciente_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#CondioClnica -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#CondioClnica">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#CondioDeSade -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#CondioDeSade">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Coocorrencia_01 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Coocorrencia_01">
+        <rdf:type rdf:resource="http://example.com#CoocorrnciaClnica"/>
+        <gufo:mediates rdf:resource="http://example.com#Comorbidade_01"/>
+        <gufo:mediates rdf:resource="http://example.com#TDM_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#CoocorrnciaClnica -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#CoocorrnciaClnica">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#CrianaEAdolescente -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#CrianaEAdolescente">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Phase"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Diabetes -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Diabetes">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#DificuldadeDeConcentrao -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#DificuldadeDeConcentrao">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#DoenaCardiovascular -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#DoenaCardiovascular">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#EpisdioDepressivoMaior -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#EpisdioDepressivoMaior">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Episodio_01 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Episodio_01">
+        <rdf:type rdf:resource="http://example.com#EpisdioDepressivoMaior"/>
+        <Especificador_1 rdf:resource="http://example.com#SofrimentoAnsioso"/>
+        <Gravidade_1 rdf:resource="http://example.com#Grave"/>
+        <Psicotico rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Psicotico>
+        <dataFim>2026-09-15</dataFim>
+        <dataInicio>2026-08-01</dataInicio>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Especificador -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Especificador">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#EventoClinico -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#EventoClinico">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#EventoEstressanteDeVida -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#EventoEstressanteDeVida">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#ExperinciaAdversaNaInfncia -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#ExperinciaAdversaNaInfncia">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#FadigaOuPerdaDeEnergia -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#FadigaOuPerdaDeEnergia">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Grave -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Grave">
+        <rdf:type rdf:resource="http://example.com#Gravidade"/>
+        <rdf:label>[object Object]</rdf:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Gravidade -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Gravidade">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#HumorDeprimido -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#HumorDeprimido">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#IdeaoSuicida -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#IdeaoSuicida">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#IncioNoPeriparto -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#IncioNoPeriparto">
+        <rdf:type rdf:resource="http://example.com#Especificador"/>
+        <rdf:label>[object Object]</rdf:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#IndivduoComHistricoDepressivo -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#IndivduoComHistricoDepressivo">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#InutilidadeOuCulpaExcessiva -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#InutilidadeOuCulpaExcessiva">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Leve -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Leve">
+        <rdf:type rdf:resource="http://example.com#Gravidade"/>
+        <rdf:label>[object Object]</rdf:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Moderado -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Moderado">
+        <rdf:type rdf:resource="http://example.com#Gravidade"/>
+        <rdf:label>[object Object]</rdf:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Neuroticismo -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Neuroticismo">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#NoEspecificado -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#NoEspecificado">
+        <rdf:type rdf:resource="http://example.com#Gravidade"/>
+        <rdf:label>[object Object]</rdf:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Paciente -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Paciente">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Paciente_01 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Paciente_01">
+        <rdf:type rdf:resource="http://example.com#Adulto"/>
+        <gufo:participatedIn rdf:resource="http://example.com#Episodio_01"/>
+        <gufo:participatedIn rdf:resource="http://example.com#Trauma_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Paciente_02 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Paciente_02">
+        <rdf:type rdf:resource="http://example.com#CrianaEAdolescente"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#PadroSazonal -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#PadroSazonal">
+        <rdf:type rdf:resource="http://example.com#Especificador"/>
+        <rdf:label>[object Object]</rdf:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Parente -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Parente">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#ParenteDe -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#ParenteDe">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Parente_01 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Parente_01">
+        <rdf:type rdf:resource="http://example.com#Adulto"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#PerdaDeInteresseOuPrazer -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#PerdaDeInteresseOuPrazer">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#PerturbaoDoSono -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#PerturbaoDoSono">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Pessoa -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Pessoa">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#PessoaEmLuto -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#PessoaEmLuto">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Phase"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#ProfissionalDeSade -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#ProfissionalDeSade">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Profissional_01 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Profissional_01">
+        <rdf:type rdf:resource="http://example.com#Adulto"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Sintoma -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Sintoma">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#SintomaPrimrio -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#SintomaPrimrio">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#SintomaSecundrio -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#SintomaSecundrio">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Sintoma_01 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Sintoma_01">
+        <rdf:type rdf:resource="http://example.com#HumorDeprimido"/>
+        <gufo:inheresIn rdf:resource="http://example.com#Paciente_01"/>
+        <gufo:manifestedIn rdf:resource="http://example.com#Episodio_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Sintoma_02 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Sintoma_02">
+        <rdf:type rdf:resource="http://example.com#IdeaoSuicida"/>
+        <gufo:inheresIn rdf:resource="http://example.com#Paciente_01"/>
+        <gufo:manifestedIn rdf:resource="http://example.com#Episodio_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Sintoma_03 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Sintoma_03">
+        <rdf:type rdf:resource="http://example.com#PerturbaoDoSono"/>
+        <gufo:inheresIn rdf:resource="http://example.com#Paciente_01"/>
+        <gufo:manifestedIn rdf:resource="http://example.com#Episodio_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Sintoma_04 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Sintoma_04">
+        <rdf:type rdf:resource="http://example.com#FadigaOuPerdaDeEnergia"/>
+        <gufo:inheresIn rdf:resource="http://example.com#Paciente_01"/>
+        <gufo:manifestedIn rdf:resource="http://example.com#Episodio_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Sintoma_05 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Sintoma_05">
+        <rdf:type rdf:resource="http://example.com#DificuldadeDeConcentrao"/>
+        <gufo:inheresIn rdf:resource="http://example.com#Paciente_01"/>
+        <gufo:manifestedIn rdf:resource="http://example.com#Episodio_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#SofrimentoAnsioso -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#SofrimentoAnsioso">
+        <rdf:type rdf:resource="http://example.com#Especificador"/>
+        <rdf:label>[object Object]</rdf:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#TDM_01 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#TDM_01">
+        <rdf:type rdf:resource="http://example.com#TranstornoDepressivoMaiorEmEpisdio"/>
+        <rdf:type rdf:resource="http://example.com#TranstornoDepressivoMaiorRecorrente"/>
+        <gufo:inheresIn rdf:resource="http://example.com#Paciente_01"/>
+        <gufo:manifestedIn rdf:resource="http://example.com#Episodio_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#TDM_02 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#TDM_02">
+        <rdf:type rdf:resource="http://example.com#TranstornoDepressivoMaiorDeEpisdionico"/>
+        <rdf:type rdf:resource="http://example.com#TranstornoDepressivoMaiorEmRemissoCompleta"/>
+        <gufo:inheresIn rdf:resource="http://example.com#Paciente_02"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#TDM_Parente_01 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#TDM_Parente_01">
+        <rdf:type rdf:resource="http://example.com#TranstornoDepressivoMaior"/>
+        <gufo:inheresIn rdf:resource="http://example.com#Parente_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#TranstornoDaPersonalidadeBorderline -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#TranstornoDaPersonalidadeBorderline">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#TranstornoDeAnsiedade -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#TranstornoDeAnsiedade">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#TranstornoDepressivoMaior -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#TranstornoDepressivoMaior">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#TranstornoDepressivoMaiorDeEpisdionico -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#TranstornoDepressivoMaiorDeEpisdionico">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Phase"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#TranstornoDepressivoMaiorEmEpisdio -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#TranstornoDepressivoMaiorEmEpisdio">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Phase"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#TranstornoDepressivoMaiorEmRemissoCompleta -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#TranstornoDepressivoMaiorEmRemissoCompleta">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Phase"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#TranstornoDepressivoMaiorEmRemissoParcial -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#TranstornoDepressivoMaiorEmRemissoParcial">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Phase"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#TranstornoDepressivoMaiorRecorrente -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#TranstornoDepressivoMaiorRecorrente">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Phase"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#TranstornoMental -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#TranstornoMental">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#TranstornoPorUsoDeSubstncias -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#TranstornoPorUsoDeSubstncias">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Trauma_01 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Trauma_01">
+        <rdf:type rdf:resource="http://example.com#ExperinciaAdversaNaInfncia"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#Vinculo_01 -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#Vinculo_01">
+        <rdf:type rdf:resource="http://example.com#VnculoFamiliar"/>
+        <gufo:mediates rdf:resource="http://example.com#Paciente_01"/>
+        <gufo:mediates rdf:resource="http://example.com#Parente_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#VnculoFamiliar -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#VnculoFamiliar">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.com#coocorreCom -->
+
+    <owl:NamedIndividual rdf:about="http://example.com#coocorreCom">
+        <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://example.com#Acompanha">
+        <rdfs:label xml:lang="en">Acompanha</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#AcompanhamentoClnico">
+        <rdfs:comment>Relator que estabelece o vínculo assistencial entre um profissional de saúde e um paciente.</rdfs:comment>
+        <rdfs:label xml:lang="en">Acompanhamento Cl�nico</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#Adulto">
+        <rdfs:comment>Fase etária da pessoa com idade igual ou superior a 18 anos.</rdfs:comment>
+        <rdfs:label xml:lang="en">Adulto</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#AgitaoOuRetardoPsicomotor">
+        <rdfs:label xml:lang="en">Agita��o ou retardo psicomotor</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#AlteraoDePesoOuApetite">
+        <rdfs:label xml:lang="en">Altera��o de peso ou apetite</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#Comorbidade">
+        <rdfs:comment>Papel assumido por uma condição clínica que coocorre simultaneamente com o Transtorno Depressivo Maior.</rdfs:comment>
+        <rdfs:label xml:lang="en">Comorbidade</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#CondioClnica">
+        <rdfs:comment>Subtipo de condição de saúde referente a doenças médicas gerais ou somáticas (ex.: diabetes, doenças cardiovasculares).</rdfs:comment>
+        <rdfs:label xml:lang="en">Condi��o cl�nica</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#CondioDeSade">
+        <rdfs:comment>Modo intrínseco (IntrinsicMode) inerente a uma pessoa que representa seu estado clínico ou psiquiátrico.</rdfs:comment>
+        <rdfs:label xml:lang="en">Condi��o de sa�de</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#CoocorrnciaClnica">
+        <rdfs:comment>Relator que formaliza a presença simultânea de uma comorbidade clínica e do Transtorno Depressivo Maior.</rdfs:comment>
+        <rdfs:label xml:lang="en">Coocorr�ncia cl�nica</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#CrianaEAdolescente">
+        <rdfs:comment>Fase etária da pessoa em desenvolvimento infantojuvenil (menor de 18 anos).</rdfs:comment>
+        <rdfs:label xml:lang="en">Crian�a e Adolescente</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#Diabetes">
+        <rdfs:label xml:lang="en">Diabetes</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#DificuldadeDeConcentrao">
+        <rdfs:label xml:lang="en">Dificuldade de concentra��o</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#DoenaCardiovascular">
+        <rdfs:label xml:lang="en">Doen�a cardiovascular</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#EpisdioDepressivoMaior">
+        <rdfs:comment>Evento clínico com duração mínima de duas semanas caracterizado pela manifestação de pelo menos cinco sintomas depressivos, incluindo ao menos um sintoma primário (DSM-5).</rdfs:comment>
+        <rdfs:label xml:lang="en">Epis�dio depressivo maior</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#Especificador">
+        <rdf:label xml:lang="pt-br">CaractersticasAtpicas, CaractersticasMelanclicas, CaractersticasMistas, Catatonia, IncioNoPeriparto, PadroSazonal, SofrimentoAnsioso</rdf:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#EventoClinico">
+        <rdfs:comment>Evento (Event) relevante para o histórico longitudinal e diagnóstico psiquiátrico do paciente.</rdfs:comment>
+        <rdfs:label xml:lang="en">EventoClinico</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#EventoEstressanteDeVida">
+        <rdfs:comment>Evento ambiental ou psicossocial agudo que pode atuar como fator precipitante de episódios depressivos.</rdfs:comment>
+        <rdfs:label xml:lang="en">Evento estressante de vida</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#ExperinciaAdversaNaInfncia">
+        <rdfs:comment>Evento traumático ou adverso ocorrido na infância ou adolescência que eleva o risco de desenvolvimento de depressão.</rdfs:comment>
+        <rdfs:label xml:lang="en">Experi�ncia adversa na inf�ncia</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#FadigaOuPerdaDeEnergia">
+        <rdfs:label xml:lang="en">Fadiga ou perda de energia</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#Gravidade">
+        <rdf:label xml:lang="pt-br">Leve, Moderado, Grave, NoEspecificado</rdf:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#HumorDeprimido">
+        <rdfs:label xml:lang="en">Humor deprimido</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#IdeaoSuicida">
+        <rdfs:label xml:lang="en">Idea��o suicida</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#IndivduoComHistricoDepressivo">
+        <rdfs:comment>Papel assumido por uma pessoa que já participou de ao menos um Episódio Depressivo Maior.</rdfs:comment>
+        <rdfs:label xml:lang="en">Indiv�duo com Hist�rico Depressivo</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#InutilidadeOuCulpaExcessiva">
+        <rdfs:label xml:lang="en">Inutilidade ou culpa excessiva</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#Neuroticismo">
+        <rdfs:comment>Traço de personalidade (fator de risco temperamental) caracterizado por afetividade negativa e vulnerabilidade ao estresse.</rdfs:comment>
+        <rdfs:label xml:lang="en">Neuroticismo</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#Paciente">
+        <rdfs:comment>Papel desempenhado por uma pessoa submetida a acompanhamento clínico.</rdfs:comment>
+        <rdfs:label xml:lang="en">Paciente</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#Parente">
+        <rdfs:comment>Papel desempenhado por uma pessoa ligada a um paciente por vínculo familiar.</rdfs:comment>
+        <rdfs:label xml:lang="en">Parente</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#ParenteDe">
+        <rdfs:label xml:lang="en">�ParenteDe</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#PerdaDeInteresseOuPrazer">
+        <rdfs:label xml:lang="en">Perda de interesse ou prazer</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#PerturbaoDoSono">
+        <rdfs:label xml:lang="en">Perturba��o do sono</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#Pessoa">
+        <rdfs:comment xml:lang="pt-br">Entidade humana individual (FunctionalComplex) que atua como portadora de condições de saúde e sintomas clínicos.</rdfs:comment>
+        <rdfs:label xml:lang="en">Pessoa</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#PessoaEmLuto">
+        <rdfs:comment>Fase transitória da pessoa que vivencia reação à perda de ente querido, relevante para diagnóstico diferencial do DSM-5.</rdfs:comment>
+        <rdfs:label xml:lang="en">Pessoa em Luto</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#ProfissionalDeSade">
+        <rdfs:comment>Papel desempenhado por uma pessoa habilitada que conduz o acompanhamento clínico de um paciente.</rdfs:comment>
+        <rdfs:label xml:lang="en">Profissional de sa�de</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#Sintoma">
+        <rdfs:comment>Modo intrínseco inerente a uma pessoa que expressa uma manifestação clínica perceptível de um episódio depressivo.</rdfs:comment>
+        <rdfs:label xml:lang="en">Sintoma</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#SintomaPrimrio">
+        <rdfs:comment>Sintoma nuclear obrigatório (Humor Deprimido ou Perda de Interesse/Prazer) do qual ao menos um deve estar presente para o diagnóstico de Episódio Depressivo Maior.</rdfs:comment>
+        <rdfs:label xml:lang="en">Sintoma Prim�rio</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#SintomaSecundrio">
+        <rdfs:comment>Sintoma complementar do critério diagnóstico A do DSM-5 (alteração de sono, apetite/peso, agitação/retardo psicomotor, fadiga, culpa/inutilidade, dificuldade de concentração ou ideação suicida).</rdfs:comment>
+        <rdfs:label xml:lang="en">Sintoma Secund�rio</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#TranstornoDaPersonalidadeBorderline">
+        <rdfs:label xml:lang="en">Transtorno da personalidade borderline</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#TranstornoDeAnsiedade">
+        <rdfs:label xml:lang="en">Transtorno de ansiedade</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#TranstornoDepressivoMaior">
+        <rdfs:comment>Transtorno mental caracterizado pela ocorrência de um ou mais episódios depressivos maiores sem histórico de mania ou hipomania (DSM-5).</rdfs:comment>
+        <rdfs:label xml:lang="en">Transtorno depressivo maior</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#TranstornoDepressivoMaiorDeEpisdionico">
+        <rdfs:label xml:lang="en">Transtorno depressivo maior de epis�dio �nico</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#TranstornoDepressivoMaiorEmEpisdio">
+        <rdfs:label xml:lang="en">Transtorno depressivo maior em epis�dio</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#TranstornoDepressivoMaiorEmRemissoCompleta">
+        <rdfs:label xml:lang="en">Transtorno depressivo maior em remiss�o completa</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#TranstornoDepressivoMaiorEmRemissoParcial">
+        <rdfs:label xml:lang="en">Transtorno depressivo maior em remiss�o parcial</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#TranstornoDepressivoMaiorRecorrente">
+        <rdfs:label xml:lang="en">Transtorno depressivo maior recorrente</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#TranstornoMental">
+        <rdfs:comment>Subtipo de condição de saúde caracterizado por perturbação clinicamente significativa na cognição, regulação emocional ou comportamento.</rdfs:comment>
+        <rdfs:label xml:lang="en">Transtorno mental</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#TranstornoPorUsoDeSubstncias">
+        <rdfs:label xml:lang="en">Transtorno por uso de subst�ncias</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#VnculoFamiliar">
+        <rdfs:comment>Relator que estabelece a relação de parentesco entre um paciente e um parente.</rdfs:comment>
+        <rdfs:label xml:lang="en">V�nculo Familiar</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.com#coocorreCom">
+        <rdfs:label xml:lang="en">coocorreCom</rdfs:label>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://example.com#AgitaoOuRetardoPsicomotor"/>
+            <rdf:Description rdf:about="http://example.com#AlteraoDePesoOuApetite"/>
+            <rdf:Description rdf:about="http://example.com#DificuldadeDeConcentrao"/>
+            <rdf:Description rdf:about="http://example.com#FadigaOuPerdaDeEnergia"/>
+            <rdf:Description rdf:about="http://example.com#IdeaoSuicida"/>
+            <rdf:Description rdf:about="http://example.com#InutilidadeOuCulpaExcessiva"/>
+            <rdf:Description rdf:about="http://example.com#PerturbaoDoSono"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://example.com#TranstornoDaPersonalidadeBorderline"/>
+            <rdf:Description rdf:about="http://example.com#TranstornoDeAnsiedade"/>
+            <rdf:Description rdf:about="http://example.com#TranstornoDepressivoMaior"/>
+            <rdf:Description rdf:about="http://example.com#TranstornoPorUsoDeSubstncias"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
