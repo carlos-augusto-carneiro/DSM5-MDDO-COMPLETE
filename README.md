@@ -1,21 +1,32 @@
 "DSM5-MDDO" 
 ---
-Para rodar recomenda usar venv
+Para rodar recomenda-se usar venv
 comando:
 Windwons
+```console
 Python -m venv venv
+```
 linux
+```console
+aaa
+```
 
 
 depois no terminal
 windows
+```console
 venv/Script/activate
+```
 linux
+```console
+venv/Script/activate
+```
 
 No requeriments tem as bibliotecas usadas para rodar as consultas
 
+```console
 Pip install -r requirements.txt
-
+```
 
 ---
 DSM5-MDDO é uma ontologia de domínio sobre o Transtorno Depressivo Maior (TDM), 
@@ -35,7 +46,7 @@ traço de neuroticismo, que o DSM-5 associa à predisposição, e participa de e
 experiências adversas na infância e eventos estressantes de vida. É aqui que estão os 
 fatores de risco individuais e ambientais. 
 
-![Visão de Pessoa]()
+![Visão de Pessoa](img/VisãoPessoas.png)
 
 ### Sintoma 
 Sintoma é um mode, porque só existe como característica de uma pessoa. Está dividido 
@@ -44,7 +55,7 @@ secundário (os outros sete critérios do DSM-5). Cada um dos nove é um subkind
 estrutura permite saber quais sintomas existem, quais são obrigatórios e quantos entram 
 na regra dos cinco. 
 
-![Visão de Sintoma]()
+![Visão de Sintoma](img/VisãoSintomas.png)
 
 ### Condição de Saúde e Comorbidade 
 Condição de saúde é um mode da pessoa, com dois ramos: transtorno mental 
@@ -53,7 +64,7 @@ clínica (diabetes e doença cardiovascular). Uma condição é comorbidade só 
 ao TDM na mesma pessoa, por isso Comorbidade é um role, ligado ao TDM por um relator 
 (Coocorrência clínica) e pela relação “é comorbidade de”. 
 
-![Visão de Condição de Saúde]()
+![Visão de Condição de Saúde](img/CondiçãoDeSaúde.png)
 
 
 ### Eventos 
@@ -63,7 +74,7 @@ características psicóticas e especificadores são atributos do episódio, tipa
 enumerações. O TDM tem fases: curso (episódio único ou recorrente) e status clínico (em 
 episódio, remissão parcial ou completa). 
 
-![Visão de Evento]()
+![Visão de Evento](img/EventVision.png)
 
 
 ---
